@@ -38,7 +38,8 @@ Known Limitations & Roadmap
 
 Results & Outputs
 Trajectory Validation
-![Trajectory Validation]https://github.com/SimonArnold007/leoguard-ssa/blob/main/trajectory1.jpeg
+![Trajectory Validation](https://github.com/SimonArnold007/leoguard-ssa/blob/main/trajectory1.jpeg)
+
 
 Orbital Physics
 Ground Tracks (2D)
