@@ -38,7 +38,7 @@ Known Limitations & Roadmap
 
 Results & Outputs
 Trajectory Validation
-![trajectory1] https://github.com/SimonArnold007/leoguard-ssa/blob/main/trajectory1.jpeg)
+![trajectory1](https://github.com/SimonArnold007/leoguard-ssa/blob/main/trajectory1.jpeg)
 
 
 Orbital Physics
