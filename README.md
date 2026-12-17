@@ -1,6 +1,6 @@
 # leoguard-ssa
 
-`leoguard-ssa` is a Python tool for Space Situational Awareness (SSA) that validates satellite telemetry, calculates orbital altitudes and speeds, renders 2D and 3D trajectory plots, and runs pairwise conjunction screening to detect close approaches.
+leoguard-ssa is a Python tool for Space Situational Awareness (SSA) that validates satellite telemetry, calculates orbital altitudes and speeds, renders 2D and 3D trajectory plots, and runs pairwise conjunction screening to detect close approaches.
 
 ## Features & Scripts
 
@@ -12,7 +12,7 @@
 
 ## Repository Structure
 
-```text
+text
 leoguard-ssa/
 ├── README.md
 ├── validate_trajectories.py
